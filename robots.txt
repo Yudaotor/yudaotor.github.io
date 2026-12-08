@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://yudaotor.github.io/lyrimuse/sitemap.xml
+Sitemap: https://yudaotor.github.io/lyrimuse/sitemap-home.xml
 
 #DaumWebMasterTool:47125923ebac61563e680cbb281a7d955707cd72bcbe2220a7df56222f5415f5:bBY3xhlFAprgQb834vQqzA==
